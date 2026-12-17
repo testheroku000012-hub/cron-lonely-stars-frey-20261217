@@ -6,7 +6,7 @@ Standard library only, deterministic, no arguments, no network.
 
 import os
 
-LINE = "In my defence, '* * * * *' looked lonely, so I visited it 1,440 times today instead of once this month."
+LINE = "In my defence, '* * * * *' looked lonely, so I ran it 1,440 times a day instead of once a month."
 
 
 def main() -> None:
